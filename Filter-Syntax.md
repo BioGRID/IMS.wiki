@@ -10,8 +10,16 @@ If you type a simple phrase into the smart search filter field (shown above), an
 Typing in: _"Rescue"_ as a basic filtering option would return records with an experimental system of Synthetic Rescue, records with notes containing the word rescue, and even ontology term mappings with rescue in their name such as "partial rescue". 
 
 ## Advanced Filtering Options
-Curated records may also be filtered using a more advanced syntax, allowing you to target your searches to individual columns and data fields. In square brackets in the header of the table, you will see terms such as [#B] or [@ES] or [@ATB] or [#S] to name a few. These are known as **search tags** and they can be used to limit your search to a field in the data records. Search tags that begin with a **hash (#)** are direct fields and participant fields while those that begin with an **at-symbol (@)** are references to attributes. These can be combined in any way you choose to filter your results into a more manageable set. So for instance, an entry of **#B:MRM1** would filter the table to show only **Baits** named **MRM1**. If you want to search on a term with multiple words, you need to wrap the entire search term in quotes such as "@ES:Synthetic Lethal"
+Curated records may also be filtered using a more advanced syntax, allowing you to target your searches to individual columns and data fields. In square brackets in the header of the table, you will see terms such as [#B] or [@ES] or [@ATB] or [#S] to name a few. These are known as **search tags** and they can be used to limit your search to a field in the data records. Search tags that begin with a **hash (#)** are direct fields and participant fields while those that begin with an **at-symbol (@)** are references to attributes. These can be combined in any way you choose to filter your results into a more manageable set. So for instance, an entry of **#B:MRM1** would filter the table to show only **Baits** named **MRM1**. If you want to search on a term with multiple words, you need to wrap the entire search term in quotes such as **"@ES:Synthetic Lethal"**
 
 The following are some examples of advanced searches:
 
-* 
+* **Search for Experimental Systems Two-Hybrid and Affinity Capture-MS:** "@ES:Two-Hybrid" "@ES:Affinity Capture-MS"
+* **Search for the Bait/Prey combo CDC42 and STE11:** #B:CDC42 #P:STE11
+* **Search for PTM sites on substrate NP_011786 at Residue Location 285:** #SUB:NP_011786 @RES-LOC:285
+* **Search for Notes containing the term "double mutant":** "@NOTE:double mutant"
+* **Search for records tagged Low Throughput and with an experimental system of Synthetic Lethal:** "@TT:Low Throughput" "@ES:Synthetic Lethal"
+* **Search for records with a state of error:** #S:error
+* **Search for records with the Phenotype inviable:** @P:viability
+* **Search for records with the Phenotype vegetative growth by ontology term id:** @P:APO:0000106
+* **Search for SAINT quality scores of 0.999: @SAINT:0.999
