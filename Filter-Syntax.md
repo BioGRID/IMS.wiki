@@ -14,10 +14,10 @@ Curated records may also be filtered using a more advanced syntax, allowing you 
 
 The following are some examples of advanced searches:
 
-* **Search for Experimental Systems Two-Hybrid and Affinity Capture-MS:** 
-* * "@ES:Two-Hybrid" "@ES:Affinity Capture-MS"
-* **Search for the Bait/Prey combo CDC42 and STE11:** 
-* * #B:CDC42 #P:STE11
+##### Search for Experimental Systems Two-Hybrid and Affinity Capture-MS:
+"@ES:Two-Hybrid" "@ES:Affinity Capture-MS"
+##### Search for the Bait/Prey combo CDC42 and STE11: 
+#B:CDC42 #P:STE11
 * **Search for PTM sites on substrate NP_011786 at Residue Location 285:** 
 * * #SUB:NP_011786 @RES-LOC:285
 * **Search for Notes containing the term "double mutant":** "@NOTE:double mutant"
