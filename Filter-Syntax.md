@@ -16,19 +16,27 @@ The following are some examples of advanced searches:
 
 ##### Search for Experimental Systems Two-Hybrid and Affinity Capture-MS:
 * "@ES:Two-Hybrid" "@ES:Affinity Capture-MS"
+
 ##### Search for the Bait/Prey combo CDC42 and STE11: 
-- B:CDC42 #P:STE11
+* B:CDC42 #P:STE11
+
 ##### Search for PTM sites on substrate NP_011786 at Residue Location 285:
-- SUB:NP_011786 @RES-LOC:285
+* SUB:NP_011786 @RES-LOC:285
+
 ##### Search for Notes containing the term "double mutant":
-- "@NOTE:double mutant"
+* "@NOTE:double mutant"
+
 ##### Search for records tagged Low Throughput and with an experimental system of Synthetic Lethal:
-- "@TT:Low Throughput" "@ES:Synthetic Lethal"
+* "@TT:Low Throughput" "@ES:Synthetic Lethal"
+
 ##### Search for records with a state of error: 
-- #S:error
+* #S:error
+
 ##### Search for records with the Phenotype inviable:
-- @P:viability
-##### Search for records with the Phenotype vegetative growth by ontology term id:
-- @P:APO:0000106
+* @P:viability
+
+###### Search for records with the Phenotype vegetative growth by ontology term id:
+* @P:APO:0000106
+
 ##### Search for SAINT quality scores of 0.999: 
-- @SAINT:0.999
+* @SAINT:0.999
