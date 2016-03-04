@@ -2,4 +2,4 @@ BioGRID IMS (Interaction Management System) is a comprehensive web platform desi
 
 ## Topics
 
-[[Filter Syntax]]
+* [[Filter Syntax]]
