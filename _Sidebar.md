@@ -1,1 +1,1 @@
-[[[http://i.imgur.com/OCyvjNS.png|alt="IMS Logo"|height=200px|width=200px]]](http://thebiogrid.org)
+[[[http://i.imgur.com/OCyvjNS.png|alt="IMS Logo"|height=210px|width=210px]]](http://thebiogrid.org)
