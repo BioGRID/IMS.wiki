@@ -42,6 +42,17 @@ The following are some examples of advanced searches:
 * @SAINT:0.999
 
 ## Specialized Filtering Options
-A few filtering options do not pertain to specific fields or are variations on existing fields. For example, the **@ATB** field will search all attributes in a **non-exact based search**. This means you will search all @ fields simultaneously such as ontology terms, notes, tags, external database references, etc. By non-exact, it also means it will search for individual words. So for example, if you type in "@ATB:double mutant" it will return records with notes like: "This is a double mutant" and also those with the phrase "This is double the number of mutants". Basically, any term containing both double and mutant. If you use the search term @ATBX it searches the same as mentioned above, but you would need to use an exact term, not individual words. So, using the same example as before, to pull out records with "This is a double mutant" using @ATBX you would need to type in "@ATBX:This is a double mutant".
+A few filtering options do not pertain to specific fields or are variations on existing fields. For example, the **@ATB** field will search all attributes in a **non-exact based search**. This means you will search all @ fields simultaneously such as ontology terms, notes, tags, external database references, etc. By non-exact, it also means it will search for individual words. So for example, if you type in **"@ATB:double mutant"** it will return records with notes like: "This is a double mutant" and also those with the phrase "This is double the number of mutants". Basically, any term containing both double and mutant. If you use the search term @ATBX it searches the same as mentioned above, but you would need to use an exact term, not individual words. So, using the same example as before, to pull out records with "This is a double mutant" using @ATBX you would need to type in **"@ATBX:This is a double mutant"**.
 
-Similar to above, but only searching the NOTES field, you can use @NOTE and @NOTEX to do both non-exact and exact searching as described above.
+Similar to above, but only searching the NOTES field, you can use **@NOTE** and **@NOTEX** to do both non-exact and exact searching as described above.
+
+## List of Search Tags
+The following is a partial list of available search tags. Not all tags are available for all data types, as it varies depending on the data being shown and the information recorded in the database for that record.
+
+#### Hash Based Search Tags (#)
+* #B - Search participants with the role of bait only
+* #P - Search participants with the role of prey only
+* #BO - Search organism names for participants with the role of bait only
+* #PO - Search organism names for participants with the role of prey only
+
+#### Attribute Based Search Tags (@)
