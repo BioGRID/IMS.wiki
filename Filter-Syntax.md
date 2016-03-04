@@ -54,5 +54,41 @@ The following is a partial list of available search tags. Not all tags are avail
 * #P - Search participants with the role of prey only
 * #BO - Search organism names for participants with the role of bait only
 * #PO - Search organism names for participants with the role of prey only
+* #U - Search by history user name
+* #S - Search by current record state
+* #SUB - Search participants with the role of substrate only
+* #ENZ - Search participants with the role of enzyme only
+* #O - Search organism names for all participants
+* #PS - Search all participants
+* #CT - Search all participants with the role of Chemical Target
+* #CH - Search all participants with the role of Chemical
 
 #### Attribute Based Search Tags (@)
+* @ES - Search the attribute Experimental System
+* @ACTN - Search the attribute Chemical Action
+* @ATB - Search all attributes in non-exact fashion
+* @ATBX - Search all attributes in exact fashion
+* @NOTE - Search notes in non-exact fashion
+* @NOTEX - Search all attributes in exact fashion
+* @PTM - Search post-translational modification types
+* @RES-LOC - Search PTM residue location
+* @TT - Search Throughput Tags
+* @P - Search Phenotypes
+* @CL - Search Cell Lines
+* @PW - Search Pathways
+* @TS - Search Tissue Specificity
+* @CT - Search Cell Type
+* @CH - Search Ontology Term Chemicals
+* @CLO - Search Cellular Location
+* @DS - Search Disease Association
+* @DV - Search Development
+* @EV - Search Environmental
+* @SD - Search Source Database
+* @SGA - Search SGA Scores
+* @C-SCORE - Search Confidence Scores
+* @P-VAL - Search P-Values
+* @S-VAL - Search S-Values
+* @SAINT - Search SAINT Scores
+* @DENO-SCORE - Search Denoised Score
+* @COMPASS - Search Compass Scores
+* @P-TYPE - Search Phenotype Type
