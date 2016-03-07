@@ -18,10 +18,10 @@ The following are some examples of advanced searches:
 * "@ES:Two-Hybrid" "@ES:Affinity Capture-MS"
 
 ###### Search for the Bait/Prey combo CDC42 and STE11: 
-* B:CDC42 #P:STE11
+* #B:CDC42 #P:STE11
 
 ###### Search for PTM sites on substrate NP_011786 at Residue Location 285:
-* SUB:NP_011786 @RES-LOC:285
+* #SUB:NP_011786 @RES-LOC:285
 
 ###### Search for Notes containing the term "double mutant":
 * "@NOTE:double mutant"
